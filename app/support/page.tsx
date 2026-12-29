@@ -10,7 +10,7 @@ export default function Support() {
     <div className="detail-grid">
       <header className="detail-intro enter">
         <span className="eyebrow"><i aria-hidden="true"/>Help center</span>
-        <h1>TTCoach Support</h1>
+        <h1>TT Vision Support</h1>
         <p>Help with your account, match videos, drills, and squad connections.</p>
       </header>
       <div className="detail-sections">
@@ -25,7 +25,7 @@ export default function Support() {
         <section className="detail-card enter">
           <h2>Account &amp; Data Deletion</h2>
           <ol>
-            <li>Open TTCoach and go to the <strong>Profile</strong> tab.</li>
+            <li>Open TT Vision and go to the <strong>Profile</strong> tab.</li>
             <li>Select <strong>Delete Account</strong> and confirm to permanently remove your account and associated records.</li>
             <li>If you cannot sign in to the app, email {address} from your registered email address and we will assist you.</li>
           </ol>

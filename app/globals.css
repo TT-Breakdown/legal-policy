@@ -26,7 +26,7 @@ body { background: var(--p-bg); color: var(--p-ink); font-family: var(--font-tex
 .masthead { position: sticky; top: 0; z-index: 5; background: var(--p-bg); border-bottom: 1px solid var(--rule); }
 .navrow { height: 76px; gap: 16px; }
 .brand { min-height: 44px; flex: none; gap: 11px; font-size: 24px; letter-spacing: -.06em; font-weight: 650; }
-.brand-mark { display: grid; place-items: center; width: 38px; height: 38px; padding-right: 3px; border-radius: 9px; background: var(--p-accent); color: white; font: italic 750 21px/1 var(--font-text); letter-spacing: -.13em; }
+.brand-mark { display: block; flex: none; width: 38px; height: 38px; border-radius: 9px; border: 1px solid var(--rule); background: #fff; object-fit: cover; }
 .navlinks { gap: 5px; min-width: 0; }
 .navlinks a { display: grid; flex: none; place-items: center; min-height: 44px; min-width: 44px; padding-inline: 16px; border-radius: 6px; color: var(--p-muted); font-size: 14px; font-weight: 500; transition: background 180ms var(--spring), transform 180ms var(--spring); }
 .navlinks a[aria-current] { color: var(--p-ink); background: var(--p-surface); }
@@ -101,7 +101,7 @@ strong { font-weight: 600; color: var(--p-ink); }
   .wrap { width: calc(100% - 32px); }
   .navrow { width: calc(100% - 16px); height: 59px; gap: 6px; }
   .brand { gap: 4px; font-size: 16px; }
-  .brand-mark { width: 25px; height: 26px; font-size: 15px; border-radius: 6px; }
+  .brand-mark { width: 26px; height: 26px; border-radius: 6px; }
   .navlinks { overflow-x: auto; gap: 0; scrollbar-width: none; padding: 3px; }
   .navlinks a { font-size: 12px; letter-spacing: -.025em; padding-inline: clamp(3px, calc((100vw - 390px) / 12), 9px); }
   .navlinks a:focus-visible { outline-offset: -3px; }
