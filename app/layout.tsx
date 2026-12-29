@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { Navigation } from "@/components/navigation";
 import { email } from "@/components/resources";
@@ -17,8 +18,8 @@ const chivoMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: { default: "TTCoach Legal & Support", template: "%s · TTCoach" },
-  description: "Privacy policy, terms of use, and support resources for the TTCoach table tennis coaching app.",
+  title: { default: "TT Vision Legal & Support", template: "%s · TT Vision" },
+  description: "Privacy policy, terms of use, and support resources for the TT Vision table tennis coaching app.",
   other: { "page-type": "software", "site-kind": "software" },
 };
 
@@ -29,9 +30,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <a className="skip" href="#main">Skip to content</a>
         <header className="masthead">
           <div className="wrap navrow flex items-center justify-between">
-            <Link href="/" className="brand flex items-center" aria-label="TTCoach home">
-              <span className="brand-mark" aria-hidden="true">TT</span>
-              <span>TTCoach</span>
+            <Link href="/" className="brand flex items-center" aria-label="TT Vision home">
+              <Image src="/legal-policy/logo.png" alt="" width={38} height={38} className="brand-mark" loading="eager" />
+              <span>TT Vision</span>
             </Link>
             <Navigation />
           </div>
@@ -39,7 +40,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main className="wrap grow" id="main" tabIndex={-1}>{children}</main>
         <footer>
           <div className="wrap footer-inner">
-            <span>© 2026 TTCoach · Effective Date: December 2026</span>
+            <span>© 2026 TT Vision · Effective Date: December 2026</span>
             <span>Contact: <a href={`mailto:${email}`}>{email}</a></span>
           </div>
         </footer>

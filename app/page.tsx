@@ -7,11 +7,11 @@ export default function Overview() {
   return (
     <div className="overview">
       <header className="hero enter">
-        <Image src="/legal-policy-coach/table-tennis.webp" alt="" fill preload sizes="100vw" className="hero-photo" />
+        <Image src="/legal-policy/table-tennis.webp" alt="" fill preload sizes="100vw" className="hero-photo" />
         <div className="hero-copy">
           <span className="eyebrow"><i aria-hidden="true" />Official resources</span>
-          <h1>TTCoach <span>Legal &amp; Support</span></h1>
-          <p>Privacy policy, terms of use, and support resources for the TTCoach table tennis coaching app.</p>
+          <h1>TT Vision <span>Legal &amp; Support</span></h1>
+          <p>Privacy policy, terms of use, and support resources for the TT Vision table tennis coaching app.</p>
         </div>
       </header>
       <section aria-label="Legal and support resources" className="resource-grid grid">
